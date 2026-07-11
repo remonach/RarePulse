@@ -1,0 +1,126 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: 'Segoe UI', Roboto, sans-serif; 
+}
+
+body { 
+  background: #f8fafc; 
+  min-height: 100vh; 
+  display: flex; 
+  flex-direction: column; 
+}
+    
+nav { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 18px 50px; 
+  background: #0f172a; 
+  border-bottom: 2px solid #ef4444; 
+}
+
+.logo { 
+  font-size: 26px; 
+  font-weight: 800; 
+  color: #fff; 
+  text-decoration: none; 
+}
+.logo span { color: #ef4444; }
+
+.content-wrapper { 
+  max-width: 480px; 
+  width: 100%; 
+  margin: 80px auto; 
+  padding: 0 20px; 
+}
+
+.login-card { 
+  background: #ffffff; 
+  border-radius: 20px; 
+  border: 1px solid #e2e8f0; 
+  padding: 40px; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+  text-align: center; 
+}
+    
+.login-h1 { 
+  font-size: 30px; 
+  font-weight: 800; 
+  color: #1e293b; 
+  margin-bottom: 30px; 
+}
+    
+.input-group { 
+  margin-bottom: 20px; 
+  text-align: left; 
+}
+
+.input-group input { 
+  width: 100%; 
+  padding: 14px 20px; 
+  background: #fff; 
+  border: 1px solid #cbd5e1; 
+  border-radius: 12px; 
+  font-size: 15px; 
+  color: #1e293b; 
+  outline: none; 
+}
+
+.input-group input:focus { 
+  border-color: #ef4444; 
+}
+    
+.submit-btn { 
+  width: 100%; 
+  padding: 16px; 
+  font-size: 15px; 
+  font-weight: 700; 
+  color: #fff; 
+  background: #0891b2; 
+  border: none; 
+  border-radius: 14px; 
+  cursor: pointer; 
+  margin-top: 10px;
+}
+
+.submit-btn:hover { 
+  background: #06b6d4; 
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  margin-bottom: 25px;
+  font-size: 13px;
+}
+
+.form-options a {
+  color: #ef4444;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.form-options a:hover {
+  text-decoration: underline;
+}
+
+.signup-link { 
+  margin-top: 25px; 
+  font-size: 14px; 
+  color: #64748b; 
+}
+
+.signup-link a { 
+  color: #06b6d4; 
+  font-weight: 700; 
+  text-decoration: none; 
+  margin-left: 5px; 
+}
+
+.signup-link a:hover { 
+  text-decoration: underline; 
+}

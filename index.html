@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RarePulse</title>
+  
+  
+  <link rel="stylesheet" href="style_index.css">
+  
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <nav>
+    <div class="logo">Rare<span>Pulse</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="blood_requests.php" class="inactive">Blood Requests</a>
+      <a href="contact.php" class="inactive">Contact Support</a>
+      <a href="receiver_info.php" class="inactive">Search Blood</a>
+      <a href="profile.php" class="inactive">Profile</a>
+      <a href="admin_dashboard.php" class="inactive">Admin</a>
+    </div>
+    <a href="login.html" class="log-in-btn">Log in</a>
+  </nav>
+
+  
+  <main>
+    <div class="content-wrapper">
+      <h1 class="hero-h1">Rare<span>Pulse</span></h1>
+      <h2 class="hero-h2">Connecting Donors and Receivers</h2>
+      <p class="hero-p">Join our secure platform to automate request matching, locate verified blood groups swiftly, and help save lives.</p>
+
+      
+      <div class="notice-container" id="fraudNotice">
+        <div class="glass-notice-card">
+          <div class="notice-header">
+            <div class="alert-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" fill="#ef4444"/>
+                <path d="M12 7V13" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="12" cy="16.5" r="1.2" fill="white"/>
+              </svg>
+            </div>
+            <h2>⚠️ প্রতারক হতে সাবধান</h2>
+          </div>
+          
+          <div class="notice-body">
+            <p>রক্ত দিবে বলে কেউ <strong>বিকাশ, নগদ, রকেট বা মোবাইলে ভাড়া বাবদ, তেল বাবদ, কিংবা ভুলে মানিব্যাগ রেখে এসেছি</strong> ইত্যাদি বলে টাকা চাইলে এক টাকাও দিবেন না। এরা পেশাদার প্রতারক। টাকা পেয়ে আসছি বলে একটু পরে ফোন বন্ধ করে রাখবে। এরা ব্লাড দেয় না, ওঁৎ পেতে থাকে। ফাঁদ পেতে মিথ্যা বলে টাকা হাতিয়ে নেয়, তাই ব্যাপারটি জেনে রাখুন, রোগীর লোককেও জানিয়ে রাখুন।</p>
+            <p>রোগীর পরিস্থিতি যেমনই হোক, এদের উপর ভরসা কিংবা বিশ্বাস করে টাকা পাঠিয়ে অপেক্ষায় থেকে রোগীর জীবন সংকটে ফেলবেন না।</p>
+            <p>এছাড়াও ওয়েবসাইটে কারো প্রোফাইল বা রক্তদানের তারিখ/লোকেশন আপডেট না থাকলে তাকে <strong>RarePulse</strong> সাথে যোগাযোগ করে ঠিক করে নিতে বলুন। প্রয়োজনে আমাদের প্ল্যাটফর্মে রিপোর্ট/রিভিউ প্রদান করুন।</p>
+          </div>
+
+          <div class="notice-footer">
+            <button class="notice-btn" onclick="closeNotice()">ঠিক আছে, বুঝতে পেরেছি</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  
+  <script>
+    function closeNotice() {
+      const notice = document.getElementById('fraudNotice');
+      if (notice) {
+        notice.style.transition = "all 0.4s ease";
+        notice.style.opacity = "0";
+        notice.style.transform = "translateY(15px)";
+        setTimeout(() => {
+          notice.style.display = "none";
+        }, 400);
+      }
+    }
+  </script>
+
+</body>
+</html>

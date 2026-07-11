@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RarePulse - Create Account</title>
+  
+  <style>
+    
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif; 
+    }
+    
+    body {
+      background: radial-gradient(circle at 50% 50%, #fef2f2 0%, #f8fafc 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      color: #0f172a;
+    }
+
+    
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 50px;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 2px solid #ef4444;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .logo { 
+      font-size: 26px; 
+      font-weight: 800; 
+      color: #fff; 
+      letter-spacing: -0.5px; 
+    }
+    .logo span { color: #ef4444; }
+    
+    .nav-links {
+      display: flex; 
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      padding: 6px 14px;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .nav-links a {
+      padding: 10px 24px; 
+      text-decoration: none; 
+      font-size: 14px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 50px;
+    }
+
+    .nav-links a.inactive { color: rgba(255, 255, 255, 0.7); font-weight: 600; }
+    .nav-links a.inactive:hover { background: rgba(255, 255, 255, 0.07); color: #fff; transform: translateY(-1px); }
+
+    .log-in-btn { 
+      padding: 12px 28px; 
+      text-decoration: none; 
+      color: #fff; 
+      font-weight: 700; 
+      font-size: 14px; 
+      background: rgba(255, 255, 255, 0.05); 
+      border-radius: 50px; 
+      border: 1px solid rgba(255, 255, 255, 0.1); 
+      transition: all 0.3s ease; 
+    }
+    .log-in-btn:hover { background: #fff; color: #0f172a; transform: translateY(-2px); }
+
+   
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .content-wrapper {
+      width: 100%;
+      max-width: 540px;
+    }
+
+    
+    .signup-card {
+      background: rgba(255, 255, 255, 0.78);
+      border-radius: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      padding: 45px 40px;
+      box-shadow: 0 25px 50px rgba(15, 23, 42, 0.04), 0 10px 25px rgba(239, 68, 68, 0.02);
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .signup-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 30px 60px rgba(239, 68, 68, 0.06), 0 10px 20px rgba(15, 23, 42, 0.02);
+    }
+
+    .signup-h1 { 
+      font-size: 34px; 
+      font-weight: 800; 
+      color: #1e293b; 
+      margin-bottom: 12px; 
+      text-align: center;
+    }
+    
+    .signup-p { 
+      font-size: 14.5px; 
+      color: #64748b; 
+      font-weight: 500; 
+      line-height: 1.5; 
+      margin-bottom: 35px; 
+      text-align: center;
+    }
+
+    
+    .input-group { 
+      width: 100%; 
+      margin-bottom: 20px; 
+    }
+    
+    .input-group input {
+      width: 100%; 
+      padding: 16px 24px; 
+      border-radius: 16px;
+      border: 1px solid rgba(15, 23, 42, 0.08); 
+      background: rgba(255, 255, 255, 0.8);
+      font-size: 15px; 
+      font-weight: 500; 
+      color: #1e293b; 
+      outline: none;
+      transition: all 0.3s ease;
+    }
+    
+    .input-group input:focus { 
+      border-color: rgba(239, 68, 68, 0.4); 
+      background: #ffffff; 
+      box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.08); 
+    }
+
+    
+    .submit-btn {
+      width: 100%;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 50px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 16px;
+      background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%); /* সায়ান কালার থিম */
+      box-shadow: 0 6px 15px rgba(6, 182, 212, 0.25);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px rgba(6, 182, 212, 0.35);
+    }
+
+    
+    .login-redirect {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 14px;
+      color: #64748b;
+      font-weight: 500;
+    }
+    
+    .login-redirect a {
+      color: #ef4444;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .login-redirect a:hover { text-decoration: underline; }
+
+   
+    footer { 
+      padding: 20px 50px; 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      border-top: 1px solid rgba(15, 23, 42, 0.05); 
+      font-size: 13px; 
+      color: #64748b; 
+      font-weight: 500; 
+    }
+  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Rare<span>Pulse</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="inactive">Home</a>
+      <a href="donor_profiles.php" class="inactive">Donor Profiles</a>
+      <a href="contact.php" class="inactive">Contact Support</a>
+      <a href="receiver_info.php" class="inactive">Receiver Information</a>
+      <a href="profile.php" class="inactive">Profile</a>
+      <a href="admin_dashboard.php" class="inactive">Admin</a>
+    </div>
+    <a href="login.html" class="log-in-btn">Log in</a>
+  </nav>
+
+  <main>
+    <div class="content-wrapper">
+      
+      <div class="signup-card">
+        <h1 class="signup-h1">Create My Account</h1>
+        <p class="signup-p">Please enter your name, email and password to access your profile and connect with other.</p>
+        
+        <form action="account_info.php" method="POST">
+          
+          <div class="input-group">
+            <input type="text" placeholder="Name" required>
+          </div>
+          
+          <div class="input-group">
+            <input type="text" placeholder="Number or Email" required>
+          </div>
+          
+          <div class="input-group">
+            <input type="password" placeholder="Password" required>
+          </div>
+          
+          <button type="submit" class="submit-btn">Sign in</button>
+        </form>
+
+        <div class="login-redirect">
+          Already have an account? <a href="login.html">Log in here</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>www.rarepulse.com</div>
+    <div>rarepulse@gmail.com</div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: 'Segoe UI', Roboto, sans-serif; 
+}
+
+body { 
+  background: #f8fafc; 
+  min-height: 100vh; 
+  display: flex; 
+  flex-direction: column; 
+}
+    
+nav { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  padding: 18px 50px; 
+  background: #0f172a; 
+  border-bottom: 2px solid #ef4444; 
+}
+
+.logo { 
+  font-size: 26px; 
+  font-weight: 800; 
+  color: #fff; 
+  text-decoration: none; 
+}
+.logo span { color: #ef4444; }
+
+.content-wrapper { 
+  max-width: 550px; 
+  width: 100%; 
+  margin: 60px auto; 
+  padding: 0 20px; 
+}
+
+.forgot-card { 
+  background: #ffffff; 
+  border-radius: 20px; 
+  border: 1px solid #e2e8f0; 
+  padding: 40px; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05); 
+  text-align: center; 
+}
+    
+.forgot-h1 { 
+  font-size: 28px; 
+  font-weight: 800; 
+  color: #1e293b; 
+  margin-bottom: 15px; 
+}
+
+.forgot-p { 
+  font-size: 14px; 
+  color: #64748b; 
+  margin-bottom: 30px; 
+  line-height: 1.6; 
+}
+    
+.input-group { 
+  margin-bottom: 25px; 
+  text-align: left; 
+}
+
+.input-group input { 
+  width: 100%; 
+  padding: 14px 20px; 
+  background: #fff; 
+  border: 1px solid #cbd5e1; 
+  border-radius: 12px; 
+  font-size: 15px; 
+  color: #1e293b; 
+  outline: none; 
+}
+
+.input-group input:focus { 
+  border-color: #ef4444; 
+}
+    
+.submit-btn { 
+  width: 100%; 
+  padding: 16px; 
+  font-size: 15px; 
+  font-weight: 700; 
+  color: #fff; 
+  background: #ef4444; 
+  border: none; 
+  border-radius: 14px; 
+  cursor: pointer; 
+}
+
+.submit-btn:hover { 
+  background: #dc2626; 
+}
+
+.back-to-login { 
+  margin-top: 25px; 
+  font-size: 14px; 
+  color: #64748b; 
+}
+
+.back-to-login a { 
+  color: #06b6d4; 
+  font-weight: 700; 
+  text-decoration: none; 
+  margin-left: 5px; 
+}
+
+.back-to-login a:hover { 
+  text-decoration: underline; 
+}

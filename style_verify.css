@@ -1,0 +1,140 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+  font-family: 'Segoe UI', Roboto, sans-serif; 
+}
+
+body {
+  background: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  color: #0f172a;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: #0f172a;
+  border-bottom: 2px solid #ef4444;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo { 
+  font-size: 26px; 
+  font-weight: 800; 
+  color: #fff; 
+}
+.logo span { color: #ef4444; }
+
+.nav-links {
+  display: flex; 
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px 14px;
+  border-radius: 50px;
+}
+
+.nav-links a {
+  padding: 10px 24px; 
+  text-decoration: none; 
+  font-size: 14px;
+  border-radius: 50px;
+  color: rgba(255, 255, 255, 0.7); 
+  font-weight: 600;
+}
+
+.log-in-btn { 
+  padding: 12px 28px; 
+  text-decoration: none; 
+  color: #fff; 
+  font-weight: 700; 
+  font-size: 14px; 
+  background: rgba(255, 255, 255, 0.1); 
+  border-radius: 50px; 
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: 580px;
+}
+
+.otp-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  padding: 45px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.otp-h1 { 
+  font-size: 34px; 
+  font-weight: 800; 
+  color: #1e293b; 
+  margin-bottom: 15px; 
+  text-align: center;
+}
+
+.otp-p { 
+  font-size: 14px; 
+  color: #64748b; 
+  line-height: 1.6; 
+  margin-bottom: 35px; 
+  text-align: center;
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.timer-container {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  background: #0891b2;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #06b6d4;
+}
+
+footer { 
+  padding: 20px 50px; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  border-top: 1px solid #e2e8f0; 
+  font-size: 13px; 
+  color: #64748b; 
+}

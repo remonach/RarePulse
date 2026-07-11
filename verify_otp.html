@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RarePulse - Verify OTP</title>
+  <link rel="stylesheet" href="style_verify.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Rare<span>Pulse</span></div>
+    <div class="nav-links">
+      <a href="index.html" class="inactive">Home</a>
+      <a href="donor_profiles.php" class="inactive">Donor Profiles</a>
+      <a href="contact.php" class="inactive">Contact Support</a>
+      <a href="receiver_info.php" class="inactive">Search Blood</a>
+      <a href="profile.php" class="inactive">Profile</a>
+      <a href="admin_dashboard.php" class="inactive">Admin</a>
+    </div>
+    <a href="login.html" class="log-in-btn">Log in</a>
+  </nav>
+
+  <main>
+    <div class="content-wrapper">
+      <div class="otp-card">
+        <h1 class="otp-h1">Forgot Password</h1>
+        <p class="otp-p">
+          Please enter the 6-digit verification code sent to your email to reset your password.
+        </p>
+        
+        <form action="verify_otp_check.php" method="POST">
+          <div class="otp-input-container" style="display: flex; gap: 10px; justify-content: center; margin-bottom: 20px;">
+             <input type="text" name="otp1" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+             <input type="text" name="otp2" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+             <input type="text" name="otp3" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+             <input type="text" name="otp4" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+             <input type="text" name="otp5" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+             <input type="text" name="otp6" class="otp-field" maxlength="1" required style="width: 45px; height: 45px; text-align: center; font-size: 20px; border-radius: 8px; border: 1px solid #cbd5e1; outline: none;">
+          </div>
+          
+          <div class="timer-container">
+            <span id="timer-text">Wait <strong id="countdown">30</strong>s to resend</span> 
+            <a href="#" id="resend-link" style="color: #06b6d4; font-weight: bold; text-decoration: none; display: none;" onclick="resendOTP(event)">[Resend otp]</a>
+          </div>
+        
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>www.rarepulse.com</div>
+    <div>rarepulse@gmail.com</div>
+  </footer>
+
+  <script src="otp_script.js"></script>
+
+</body>
+</html>
